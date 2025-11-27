@@ -1,0 +1,45 @@
+{
+  "name": "zapier-linkly",
+  "version": "3.2.0",
+  "description": "Linkly Zapier integration - Create short links, track clicks, UTM parameters, retargeting pixels, and automate URL management",
+  "main": "index.js",
+  "license": "MIT",
+  "homepage": "https://linklyhq.com",
+  "author": {
+    "name": "Linkly",
+    "email": "support@linklyhq.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Linkly-HQ/zapier-linkly.git"
+  },
+  "keywords": [
+    "zapier",
+    "linkly",
+    "link-shortener",
+    "url-shortener",
+    "short-link",
+    "click-tracking",
+    "analytics",
+    "utm",
+    "retargeting",
+    "marketing",
+    "automation"
+  ],
+  "scripts": {
+    "test": "jest --testTimeout 10000"
+  },
+  "engines": {
+    "node": ">=v22",
+    "npm": ">=5.6.0"
+  },
+  "dependencies": {
+    "zapier-platform-core": "18.0.1"
+  },
+  "devDependencies": {
+    "jest": "^29.6.0"
+  },
+  "zapier": {
+    "convertedByCLIVersion": "18.0.1"
+  }
+}
